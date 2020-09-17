@@ -1,4 +1,4 @@
-Hey Guys! 
+Hey Guys!
 so, on Github, a wiki is a VERY useful place for a project and you will most probably be using one if you head into a Dev Job soon :)
 
 It normally serves as a place where devs can come to if they have any problems, seeing that it should contain troubleshooting instructions
