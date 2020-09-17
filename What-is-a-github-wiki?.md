@@ -1,5 +1,3 @@
-**# What is a github wiki?**
-
 Hey Guys! 
 so, on Github, a wiki is a VERY useful place for a project and you will most probably be using one if you head into a Dev Job soon :)
 
